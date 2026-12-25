@@ -4,6 +4,8 @@
 [![Python 3.8+](https://img.shields.io/badge/python-3.8+-blue.svg)](https://www.python.org/downloads/)
 [![OpenCV](https://img.shields.io/badge/OpenCV-4.x-green.svg)](https://opencv.org/)
 
+**[Try it in your browser](https://shrinkhal.in/projects/morphology-brain-mri.html)**: move the threshold and see each step change.
+
 A clean, compact demonstration exploring classical mathematical morphology on 2D Brain Magnetic Resonance Imaging (MRI) scans.
 
 ---
