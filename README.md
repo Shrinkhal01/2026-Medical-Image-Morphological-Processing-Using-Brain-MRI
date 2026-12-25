@@ -1,6 +1,6 @@
 # Medical Image Morphological Processing Using Brain MRI
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Shrinkhal01/2026-Medical-Image-Morphological-Processing-Using-Brain-MRI/blob/main/Medical_Image_Morphological_Processing_Using_Brain_MRI.ipynb)
 [![Python 3.8+](https://img.shields.io/badge/python-3.8+-blue.svg)](https://www.python.org/downloads/)
 [![OpenCV](https://img.shields.io/badge/OpenCV-4.x-green.svg)](https://opencv.org/)
 
@@ -15,7 +15,7 @@ A clean, compact demonstration exploring classical mathematical morphology on 2D
 ### 🔑 Key Characteristics
 - **Strictly Classical Image Processing**: Zero Machine Learning, Deep Learning, CNNs, or statistical classifiers.
 - **Concise**: Streamlined into **9 clear code cells + 11 concise Markdown cells**.
-- **Direct Image Loading**: Automatically loads images from local `Brain-MRI-Images/` (`Neg0.jpg` to `Neg4.jpg`) with automatic Colab download fallback.
+- **Image Loading**: Uses your 5 images from `Brain-MRI-Images/` if they exist. If not, it uses 5 slices of a free sample brain. You can press "Run all" in Colab without any files.
 - **Worked Material**: Includes theoretical formulations, kernel heatmaps and multi-scale experiments.
 
 ---
@@ -75,20 +75,24 @@ Morphological Opening            Morphological Closing        Structuring Elemen
 
 ```
 .
-├── Medical-Image-Morphological-Processing-Using-Brain-MRI.ipynb  # Primary Google Colab Notebook (20 cells)
-├── Brain-MRI-Images/                                            # 5 Local Brain MRI Slices
-│   ├── Neg0.jpg
-│   ├── Neg1.jpg
-│   ├── Neg2.jpg
-│   ├── Neg3.jpg
-│   └── Neg4.jpg
-└── README.md                                                    # Project Documentation
+├── Medical_Image_Morphological_Processing_Using_Brain_MRI.ipynb  # Google Colab notebook (20 cells)
+├── Medical Image Morphological Processing-PPT_removed.pdf        # Slides (9 pages)
+└── README.md                                                     # Project documentation
 ```
+
+### Images used
+
+- The pictures and numbers saved in the notebook come from 5 brain MRI images, `Neg0.jpg` to `Neg4.jpg`. These images are not in this repository.
+- To use your own images, make a folder named `Brain-MRI-Images/` next to the notebook and put 5 `.jpg` or `.png` files in it. In Colab you can also set `DRIVE_FOLDER` to one folder in your Google Drive.
+- If your folder has fewer than 5 images, the notebook tries the shared Google Drive folder of this project. If that also fails, it uses 5 slices of the MNI ICBM 2009a T1 brain template. It is an average of many MRI scans, not one patient. Your pictures and numbers will then be different from the saved ones.
+- The sample comes inside the Python package `nilearn`. The notebook installs it when it is needed. This needs Python 3.10 or newer.
+- Sample credit: Copyright (C) 1993-2004 Louis Collins, McConnell Brain Imaging Centre, Montreal Neurological Institute. Source and terms: [ICBM 152 Nonlinear atlases (2009)](https://nist.mni.mcgill.ca/?p=904).
+
 ---
 
 ## 🗣️ 10-Step Walkthrough
 
-1. **Load Brain MRI**: Ingest 2D Brain MRI scan from `Brain-MRI-Images/`.
+1. **Load Brain MRI**: Read a 2D brain MRI slice from `Brain-MRI-Images/`, or from the free sample.
 2. **Matrix Representation**: Inspect spatial dimensions ($256 \times 256$) and intensity range $[0, 255]$.
 3. **Statistical Characterization**: Compute mean ($\mu$), standard deviation ($\sigma$, contrast), and plot histogram.
 4. **Binarization via Otsu**: Automatically separate brain tissue from background void without manual guessing.
