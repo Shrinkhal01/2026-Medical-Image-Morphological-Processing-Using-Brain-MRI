@@ -1,6 +1,6 @@
 # Medical Image Morphological Processing Using Brain MRI
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Shrinkhal01/2026-Medical-Image-Morphological-Processing-Using-Brain-MRI/blob/main/Medical_Image_Morphological_Processing_Using_Brain_MRI.ipynb)
 [![Python 3.8+](https://img.shields.io/badge/python-3.8+-blue.svg)](https://www.python.org/downloads/)
 [![OpenCV](https://img.shields.io/badge/OpenCV-4.x-green.svg)](https://opencv.org/)
 
